@@ -270,6 +270,9 @@ button:disabled {
 }
 #div_imgArea img {
   width: 200px;
+}
+
+.fade-in {
   animation: fadein 0.4s ease-in;
 }
 
@@ -316,9 +319,6 @@ button:disabled {
   line-height: 50px;
   font-weight: bold;
   transition: 0.3s ease;
-}
-#div_worddisplay .letter-box.revealed {
-  color: #2a7;
 }
 
 #div_letterbuttons {
