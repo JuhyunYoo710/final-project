@@ -140,7 +140,7 @@ function handleGuess(letter) {
     // failure check
     if (game.wrong >= game.maxWrong) {
         divResult.textContent = `❌ You Lose! Word was: '${game.word}'`;
-        setHangmanImage("../images/hangman_failure-1.png");
+        setHangmanImage("../images/hangman_failure.png");
         disableAllButtons();
         document.getElementById("btn_playagain").style.display = "block";
         return;
